@@ -5,7 +5,7 @@ import 'package:http/http.dart' as http;
 import '../models/user_profile.dart';
 
 class LlmService {
-  // static const String apiKey = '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'; 
+  static const String apiKey = ''; 
   static const String baseUrl = 'https://api.openai.com/v1';
 
   // 功能 1: 制定学习路线
